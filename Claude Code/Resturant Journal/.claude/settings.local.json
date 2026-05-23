@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(ls /Users/georgesarrade/ 2>/dev/null)",
+      "Bash(mv _tmp/* _tmp/.* .)",
+      "Bash(rm -rf _tmp)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(chmod 644 \"/Users/georgesarrade/Documents/Claude Code/Resturant Journal/.env\")",
+      "Bash(ipconfig getifaddr *)"
+    ]
+  }
+}
